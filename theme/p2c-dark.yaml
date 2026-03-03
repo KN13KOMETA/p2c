@@ -2,25 +2,25 @@ scheme: "Pray to Crawler"
 author: "KOMETA"
 # Calculated from Crawler darkest hair color
 # https://www.colorhexa.com/665c9f
-base00: "#161423"
-base01: "#26223c"
-base02: "#463154"
-base03: "#463f6d"
+base00: "161423"
+base01: "26223c"
+base02: "463154"
+base03: "463f6d"
 # Calculated from Crawler lightest hair color
 # https://www.colorhexa.com/f0d6f7
-base04: "#d894ea"
-base05: "#e4b5f1"
-base06: "#f0d6f7"
-base07: "#fcf7fd"
+base04: "d894ea"
+base05: "e4b5f1"
+base06: "f0d6f7"
+base07: "fcf7fd"
 # Core color
-base08: "#f15454"
+base08: "f15454"
 # Unit colors
-base09: "#ffa665"
-base0A: "#ffd37f"
-base0B: "#84f491"
+base09: "ffa665"
+base0A: "ffd37f"
+base0B: "84f491"
 # Other colors
-base0C: "#88a4ff"
-base0D: "#6f80e8"
+base0C: "88a4ff"
+base0D: "6f80e8"
 # Crawler middle hair colors
-base0E: "#edadff"
-base0F: "#bf92f8"
+base0E: "edadff"
+base0F: "bf92f8"
